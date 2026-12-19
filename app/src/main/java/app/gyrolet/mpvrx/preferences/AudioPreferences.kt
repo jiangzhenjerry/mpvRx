@@ -85,11 +85,11 @@ class AudioPreferences(
   val dualPaneForTablet = preferenceStore.getBoolean("audio_dual_pane_for_tablet", true)
   val audioAmbientMode = preferenceStore.getBoolean("audio_ambient_mode", true)
   val immersiveArtwork = preferenceStore.getBoolean("audio_immersive_artwork", false)
-  val swipeArtworkToSeek = preferenceStore.getBoolean("audio_swipe_artwork_to_seek", false)
+  val swipeArtworkToSeek = preferenceStore.getBoolean("audio_swipe_artwork_to_seek", true)
   val tapArtworkSideToSeek = preferenceStore.getBoolean("audio_tap_artwork_side_to_seek", true)
 
   // Pinching the cover in the non-immersive music player sets this; it has no settings entry.
-  val fullArtwork = preferenceStore.getBoolean("audio_full_artwork", false)
+  val fullArtwork = preferenceStore.getBoolean("audio_full_artwork", true)
 
   val animatedAlbumArtwork = preferenceStore.getBoolean("audio_animated_album_artwork", false)
   val animatedArtworkAppleMusic = preferenceStore.getBoolean("audio_animated_artwork_apple_music", true)
